@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deposit Page</title>
+</head>
+<body>
+    <h1>Deposit Page</h1>
+    <br><br><br>
+
+    <form action="" method="post">
+        {% csrf_token %}
+        
+        <label for="accnum">Account Number:</label>
+        <input type="text" name="accnum" required>
+        <br><br>
+
+        <label for="amount">Deposit Amount:</label>
+        <input type="number" name="amount" required>
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

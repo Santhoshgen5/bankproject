@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Money Tranfering System</h1>
+    <br>
+    <br>
+    <br>
+    {% csrf_token %}
+    <form action="tranferfunc" method="post">
+        {% csrf_token %}
+
+        <label for="">Form Account : </label>
+        <input name="fromacc" type="text">
+        <br>
+        <br>
+
+        <label>To Account : </label>
+        <input name="toacc" type="text">
+        <br>
+        <br>
+
+        <label for="">Amount : </label>
+        <input name="amount" type="number">
+        <br>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

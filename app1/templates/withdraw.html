@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Withdraw Page</title>
+</head>
+<body>
+    <h1>Withdraw Money</h1>
+    <br><br>
+
+    <form action="" method="post">
+        {% csrf_token %}
+
+        <label for="accnum">Account Number:</label>
+        <input type="text" name="accnum" required>
+        <br><br>
+
+        <label for="amount">Withdraw Amount:</label>
+        <input type="number" name="amount" required>
+        <br><br>
+
+        <button type="submit">Withdraw</button>
+    </form>
+</body>
+</html>

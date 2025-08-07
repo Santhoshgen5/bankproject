@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Account Creation Page</h1>
+    {% csrf_token %}
+    <form action="/createform" method="post">
+      {% csrf_token %}
+      <label for="">accound Number :</label>
+      <input name="accnum" type="text" />
+      <br /><br />
+      <label for="">Acc Holder Name :</label>
+      <input name="name" type="text" />
+      <br /><br />
+      <label>Balance : </label>
+      <input name="balance" type="number" />
+      <br /><br />
+
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
